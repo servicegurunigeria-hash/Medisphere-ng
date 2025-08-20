@@ -1,0 +1,5 @@
+{
+  "name": "Digital Health Companion",
+  "description": "An MVP mobile application to help patients in Africa manage chronic diseases like Hypertension and HIV through medication reminders, adherence tracking, health education, and manual health metric logging. Designed with offline-first principles.",
+  "requestFramePermissions": []
+}
